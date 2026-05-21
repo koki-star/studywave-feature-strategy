@@ -32,5 +32,16 @@ A hybrid of both. The incremental side lets the team ship something useful right
 | File | What it is |
 |---|---|
 | `README.md` | This document |
-| `presentation-outline.md` | Slide structure and talking points |
-| `iterative-vs-incremental-notes.md` | Comparison notes on both approaches |
+| `index.html` | Main presentation flyer page |
+| `assets/styles/style.css` | Styles for the flyer layout and design |
+| `docs/presentation-outline.md` | Slide structure and talking points |
+| `docs/iterative-vs-incremental-notes.md` | Comparison notes on both approaches |
+
+---
+
+## Suggested Structure
+
+- `index.html` keeps the entry page easy to open in Live Server
+- `assets/styles/` holds stylesheet files
+- `docs/` holds planning notes and supporting written material
+- `exports/` can be used later for generated PDFs, screenshots, or presentation outputs
